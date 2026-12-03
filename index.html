@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MRSL V4.0 Limits Range</title>
+<title>MRSL V4.0 Target Range</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -134,7 +134,7 @@ a{color:var(--teal)}
 <body>
 <div class="wrap">
   <div class="bar">
-    <h1 class="display">MRSL V4.0 Limits Range</h1>
+    <h1 class="display">MRSL V4.0 Target Range</h1>
     <div class="stats" aria-live="polite">
       <div class="stat"><b id="sRound">–</b><span>Round</span></div>
       <div class="stat"><b id="sScore">0</b><span>Score</span></div>
@@ -144,8 +144,8 @@ a{color:var(--teal)}
 
   <!-- start -->
   <section id="start" class="panel">
-    <h2 class="hero-title display">Mind the limits, catch the exceptions<small>10 technical rounds on ZDHC MRSL V4.0</small></h2>
-    <p class="lede">Three chemical drums roll across the range in every round, each with a limit, a substance group or an exception from MRSL V4.0. Only one is right. Aim, fire, and see the explanation with its source after each shot.</p>
+    <h2 class="hero-title display">Hit the conformant answer<small>10 rounds on ZDHC MRSL V4.0</small></h2>
+    <p class="lede">Three chemical drums roll across the range in every round. Only one carries the right answer. Aim, fire, and learn why with a reference after each shot.</p>
     <ul class="rules">
       <li>Click or tap a drum to fire at it. On a keyboard, press 1, 2 or 3.</li>
       <li>Each hit scores 100 points, plus up to 50 for a fast shot. You have 15 seconds a round.</li>
@@ -193,9 +193,12 @@ a{color:var(--teal)}
     <div class="refs">
       References used for the questions
       <ol>
-        <li><a href="https://downloads.roadmaptozero.com/ZDHC_MRSL_V4.0_Change_Log" target="_blank" rel="noopener">ZDHC Foundation, ZDHC MRSL Change Log V3.1 to V4.0, October 2026</a></li>
-        <li><a href="https://www.roadmaptozero.com/mrsl" target="_blank" rel="noopener">ZDHC Foundation, ZDHC MRSL page and PFAS position paper summary</a></li>
-        <li><a href="https://downloads.roadmaptozero.com/ZDHC_MRSL_V4.0_Excel" target="_blank" rel="noopener">ZDHC MRSL V4.0 (Excel), for the full list of substances and limits</a></li>
+        <li><a href="https://www.roadmaptozero.com/post/zdhc-launches-mrsl-v4-0" target="_blank" rel="noopener">ZDHC Foundation, “ZDHC launches MRSL V4.0”, 29 October 2026</a></li>
+        <li><a href="https://downloads.roadmaptozero.com/ZDHC_MRSL_V4.0_Implementation_Approach" target="_blank" rel="noopener">ZDHC MRSL V4.0 Industry Implementation Approach, October 2026</a></li>
+        <li><a href="https://downloads.roadmaptozero.com/ZDHC_MRSL_V4.0_Change_Log" target="_blank" rel="noopener">ZDHC MRSL Change Log V3.1 to V4.0, October 2026</a></li>
+        <li><a href="https://knowledge-base.roadmaptozero.com/hc/en-gb/articles/40179023217949" target="_blank" rel="noopener">ZDHC Help Centre, MRSL V4.0 implementation for chemical formulators</a></li>
+        <li><a href="https://knowledge-base.roadmaptozero.com/hc/en-gb/articles/40187977072925" target="_blank" rel="noopener">ZDHC Help Centre, MRSL V4.0 transition dates</a></li>
+        <li><a href="https://www.textileworld.com/?p=112016" target="_blank" rel="noopener">Textile World, “ZDHC launches MRSL V4.0 with strengthened chemical restrictions and updated PFAS requirements”</a></li>
       </ol>
     </div>
   </section>
@@ -203,40 +206,44 @@ a{color:var(--teal)}
 
 <script>
 const SRC = {
+  post:{t:"ZDHC Foundation, launch announcement of MRSL V4.0 (29 Oct 2026)",u:"https://www.roadmaptozero.com/post/zdhc-launches-mrsl-v4-0"},
+  impl:{t:"ZDHC MRSL V4.0 Industry Implementation Approach (Oct 2026)",u:"https://downloads.roadmaptozero.com/ZDHC_MRSL_V4.0_Implementation_Approach"},
   log:{t:"ZDHC MRSL Change Log V3.1 to V4.0 (Oct 2026)",u:"https://downloads.roadmaptozero.com/ZDHC_MRSL_V4.0_Change_Log"},
-  pfas:{t:"ZDHC MRSL page, PFAS position paper summary",u:"https://www.roadmaptozero.com/mrsl"}
+  kbF:{t:"ZDHC Help Centre: MRSL V4.0 implementation for chemical formulators",u:"https://knowledge-base.roadmaptozero.com/hc/en-gb/articles/40179023217949"},
+  kbT:{t:"ZDHC Help Centre: MRSL V4.0 transition dates",u:"https://knowledge-base.roadmaptozero.com/hc/en-gb/articles/40187977072925"},
+  tw:{t:"Textile World, report on the MRSL V4.0 launch",u:"https://www.textileworld.com/?p=112016"}
 };
 const QUESTIONS = [
-  {q:"1A Alkylphenol ethoxylates: what is the V4.0 limit for NPEO and OPEO in formulations?",
-   a:"100 mg/kg", w:["250 mg/kg","500 mg/kg"],
-   e:"V4.0 cuts the limit for APEOs (NPEO and OPEO) to 100 mg/kg. 250 mg/kg was the V3.1 value.", s:"log"},
-  {q:"1E Chlorophenols: the sum of mono-, di- and trichlorophenols drops to 25 mg/kg. Which formulations keep 50 mg/kg?",
-   a:"Leather formulations", w:["Textile printing pastes","Biocide formulations for textiles"],
-   e:"The general limit for the sum of mono-, di- and trichlorophenols falls from 50 to 25 mg/kg. Leather formulations are the exception and stay at 50 mg/kg.", s:"log"},
-  {q:"1U Aldehydes: what formaldehyde limit applies to a NON-formaldehyde-based formulation?",
-   a:"250 mg/kg", w:["1000 mg/kg","75 mg/kg"],
-   e:"Formaldehyde is new in V4.0, in group 1U. Non-formaldehyde-based formulations are limited to 250 mg/kg, while formaldehyde-based formulations are allowed up to 1000 mg/kg.", s:"log"},
-  {q:"1V PCBs: the general limit is 10 mg/kg. What is the derogated limit for silicone-based formulations?",
-   a:"50 mg/kg", w:["10 mg/kg","25 mg/kg"],
-   e:"PCBs are a new group with 10 mg/kg for all formulations. Two derogations apply: 25 mg/kg for organic dyes and pigments, and 50 mg/kg for silicone-based formulations.", s:"log"},
-  {q:"1K Cresols: the sum of isomers is now 100 mg/kg. Which formulations still keep the 500 mg/kg limit?",
-   a:"Biocide formulations for leather", w:["Leather finishing formulations","Textile dyeing auxiliaries"],
-   e:"The cresol limit (sum of all isomers) is reduced to 100 mg/kg. Biocide formulations for leather are the exception and stay at 500 mg/kg.", s:"log"},
-  {q:"1I Glycol ethers: 2-methoxypropyl acetate in leather formulations is cut to 50 mg/kg, except in…",
-   a:"Leather finishing formulations", w:["Leather tanning formulations","Biocide formulations for leather"],
-   e:"The 2-methoxypropyl acetate limit for leather formulations is reduced to 50 mg/kg, with leather finishing formulations excepted. Separately, 2-methoxypropanol in leather formulations now has a 2500 mg/kg limit.", s:"log"},
-  {q:"1T Bisphenols: which limit applies to Bisphenol AF?",
-   a:"The individual PFAS limit of 25 µg/kg", w:["A fixed limit of 1000 mg/kg","None, it is only on the Candidate List"],
-   e:"Bisphenol AF is one of four new bisphenols in group 1T. Because it is classified as a PFAS, the individual PFAS limit applies to it.", s:"log"},
-  {q:"1P PAHs: what changed for naphthalene in V4.0?",
-   a:"Its exemption was removed and it now counts in the sum of all PAHs", w:["It moved to the Candidate List","It received its own higher limit"],
-   e:"Naphthalene was previously exempt. In V4.0 the exemption is removed, so naphthalene is included in the sum of all PAHs.", s:"log"},
-  {q:"1N PFAS: what does a total fluorine result above 50 mg/kg in a formulation require?",
-   a:"Disclosure of the fluorine source to the solution provider", w:["Automatic non-conformance of the formulation","Nothing, total fluorine is for information only"],
-   e:"Targeted PFAS limits are 25 µg/kg per PFAS and 250 µg/kg for the sum. Total fluorine above 50 mg/kg is a threshold above which declaring the presence and source of fluorine to the solution provider is mandatory, with a risk-based evaluation by the solution provider and certifier.", s:"log"},
-  {q:"1M Miscellaneous: dicumyl peroxide is newly added at 1000 mg/kg. To which formulations does it apply?",
-   a:"Polymer formulations: rubber, foams and adhesives", w:["All textile wet-processing formulations","Leather tanning formulations only"],
-   e:"Dicumyl peroxide is a new substance in V4.0 with a 1000 mg/kg limit. The Change Log restricts its applicability to polymer formulations, marked R, F, A (rubber, foams, adhesives).", s:"log"}
+  {q:"When did the ZDHC Foundation launch MRSL Version 4.0?",
+   a:"29 October 2026", w:["April 2023","1 June 2028"],
+   e:"V4.0 was launched in Amsterdam on 29 October 2026. April 2023 is when V3.1 was published, and 1 June 2028 is the end of the supply chain implementation period.", s:"post"},
+  {q:"How many new substances does V4.0 add that were not covered under MRSL V3.1?",
+   a:"16", w:["6","32"],
+   e:"Version 4.0 introduces 16 substances not previously covered under V3.1, reflecting evolving industry standards and regulatory requirements.", s:"tw"},
+  {q:"Which substance was removed from the ZDHC MRSL in V4.0 after a change in its regulatory classification?",
+   a:"Titanium dioxide", w:["Formaldehyde","Bisphenols"],
+   e:"Titanium dioxide was removed following changes to its regulatory classification. Formaldehyde and bisphenols are among the substances added in V4.0.", s:"tw"},
+  {q:"Under V4.0, what is the position on intentionally added PFAS in MRSL-conformant chemical formulations?",
+   a:"They are not permitted", w:["Permitted below a formulation limit","Permitted only in leather finishing"],
+   e:"V4.0 confirms that intentionally added PFAS are not permitted in MRSL-conformant formulations. A PFAS position paper published alongside it addresses unintentional contamination and the limits of current analytical testing.", s:"tw"},
+  {q:"On which date does the transition to ZDHC MRSL V4.0 begin?",
+   a:"1 November 2026", w:["1 January 2027","1 June 2028"],
+   e:"The transition begins on 1 November 2026, and the supply chain implementation period runs until 1 June 2028.", s:"kbT"},
+  {q:"By when should chemical formulators complete recertification of their formulations against V4.0?",
+   a:"1 November 2027", w:["1 February 2027","1 June 2028"],
+   e:"Formulators can begin recertifying on 1 February 2027 and should complete recertification by 1 November 2027.", s:"kbF"},
+  {q:"When does the supply chain implementation period for MRSL V4.0 end?",
+   a:"1 June 2028", w:["1 November 2027","31 December 2029"],
+   e:"The supply chain implementation period ends on 1 June 2028. 1 November 2027 is the formulators’ recertification deadline.", s:"kbT"},
+  {q:"What sets the ZDHC MRSL apart from a traditional Restricted Substances List (RSL)?",
+   a:"It addresses chemicals at their source, in manufacturing inputs", w:["It tests only finished consumer products","It lists only Persistent Organic Pollutants"],
+   e:"An RSL focuses on finished products. The MRSL acts on chemical inputs during manufacturing, keeping hazardous substances out of production in the first place.", s:"post"},
+  {q:"Which substance entered the MRSL Candidate List in V4.0, with the intention of moving it to the main list in V5.0?",
+   a:"CI Disperse Orange 61", w:["Titanium dioxide","Carbon tetrachloride"],
+   e:"CI Disperse Orange 61 was placed on the Candidate List with the intention of listing it in V5.0. Carbon tetrachloride was added to the Archived List instead.", s:"log"},
+  {q:"The former “ZDHC MRSL Conformance Guidance” is now known as…",
+   a:"ZDHC Chemicals to Zero – Foundational (CtZ-F)", w:["ZDHC Chemical Watchlist","ZDHC MRSL Candidate List"],
+   e:"The Implementation Approach refers to ZDHC Chemicals to Zero – Foundational, noting it was previously the ZDHC MRSL Conformance Guidance.", s:"impl"}
 ];
 
 const ROUND_TIME = 15;
@@ -402,7 +409,7 @@ function endGame(){
   show("end");
   $("sRound").textContent = `${deck.length}/${deck.length}`;
   $("endScore").textContent = score;
-  $("endRank").textContent = hits >= 9 ? "Limits specialist" : hits >= 6 ? "Steady aim" : "Back to the range";
+  $("endRank").textContent = hits >= 9 ? "MRSL marksman" : hits >= 6 ? "Steady aim" : "Back to the range";
   $("endLine").textContent = `You hit ${hits} of ${deck.length} targets. ` + (hits === deck.length ? "Every answer conformant." : "Review the misses below, then take another round.");
   const ul = $("review"); ul.innerHTML = "";
   results.forEach(r=>{
